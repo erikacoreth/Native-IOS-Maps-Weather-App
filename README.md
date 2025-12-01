@@ -1,6 +1,6 @@
 # week6
 
-Complete all issue in your week 6 repository.  
+Complete all issues in your week 6 repository.  
 
 
 ## Submission requirements:
